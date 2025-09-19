@@ -1,0 +1,17 @@
+body {
+  background: linear-gradient(to right, #6dd5fa, #ffffff);
+  min-height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.card {
+  border-radius: 15px;
+}
+
+input:focus {
+  box-shadow: none;
+}
+
+h1 {
+  font-weight: bold;
+}
