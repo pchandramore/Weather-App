@@ -26,13 +26,6 @@ A simple and responsive **React Weather App** that shows the current weather for
 
 ---
 
-## Screenshots
-
-![Weather App Screenshot](./screenshot.png)  
-*Replace this with your own screenshot of the app*
-
----
-
 ## Installation
 
 1. Clone the repository:
